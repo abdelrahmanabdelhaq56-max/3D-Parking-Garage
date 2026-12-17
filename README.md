@@ -1,71 +1,84 @@
-3D Parking Garage Simulation
+🚗 مشروع محاكاة جراج ثلاثي الأبعاد (3D Parking Garage)
 
-A 3D parking garage simulation built using JavaScript, HTML, CSS, and WebGL.
+📌 نبذة عن المشروع
 
-The project simulates a parking garage where cars can enter, park in available spaces, and leave through a designated exit.
+مشروع 3D Parking Garage هو محاكاة تفاعلية لجراج سيارات ثلاثي الأبعاد تعمل داخل متصفح الإنترنت.
 
-Features
+يهدف المشروع إلى محاكاة حركة السيارات أثناء دخول الجراج والبحث عن مكان فارغ والركن، وكذلك الخروج من الجراج.
 
-- 3D garage environment rendered using WebGL.
-- Six parking spaces arranged in two rows.
-- Clear entrance and exit gates.
-- Animated car movement and parking.
-- Automatic parking space management.
-- Add and remove cars.
-- Reset the simulation.
-- Real-time dashboard showing:
-  - Total parking spaces.
-  - Empty spaces.
-  - Occupied spaces.
-  - Cars currently inside.
-  - Total cars.
-- Interactive camera controls.
-- Mouse and touch support for rotation and zoom.
-- Responsive interface for different screen sizes.
+تم تنفيذ المشروع باستخدام HTML وCSS وJavaScript وWebGL.
 
-Technologies Used
+✨ مميزات المشروع
 
-- HTML5
-- CSS3
-- JavaScript
-- WebGL
+- عرض الجراج بتقنية ثلاثية الأبعاد (3D).
+- يحتوي الجراج على 6 أماكن انتظار موزعة على صفين.
+- وجود طريق في منتصف الجراج لتسهيل حركة السيارات.
+- وجود بوابة دخول وبوابة خروج.
+- تحريك السيارات تلقائيًا إلى أماكن الانتظار.
+- إمكانية إخراج السيارات من الجراج.
+- توضيح الأماكن الفارغة والمشغولة بالألوان.
+- لوحة معلومات تعرض حالة الجراج.
+- إمكانية تدوير المشهد وتقريبه وإبعاده.
+- التفاعل مع السيارات وأماكن الانتظار.
 
-No external libraries are required.
+🛠️ التقنيات المستخدمة
 
-Project Structure
+- HTML5: بناء صفحة المشروع.
+- CSS3: تنسيق الصفحة والأزرار ولوحة التحكم.
+- JavaScript: تنفيذ منطق المحاكاة وحركة السيارات.
+- WebGL: رسم عناصر الجراج والسيارات ثلاثية الأبعاد.
 
-3D-Parking-Garage/
-│
-├── index.html   # Main HTML page
-├── style.css    # Interface styling
-├── app.js       # Main application and user interaction
-├── core.js      # WebGL setup and mathematical functions
-├── world.js     # Garage environment and parking spaces
-├── car.js       # Car models and movement
-└── sim.js       # Parking simulation logic
+📂 ملفات المشروع
 
-How to Run
+الملف| الوظيفة
+"index.html"| الصفحة الرئيسية للمشروع.
+"style.css"| تنسيق الصفحة والأزرار.
+"core.js"| الوظائف الأساسية للرسم ثلاثي الأبعاد والتحويلات الهندسية.
+"world.js"| إنشاء الجراج والأرضية والطرق والبوابات.
+"car.js"| إنشاء السيارات ورسمها وتحريكها.
+"sim.js"| إدارة المحاكاة وحركة السيارات والركن والخروج.
+"app.js"| ربط عناصر الصفحة والتحكم في المحاكاة.
 
-1. Download or clone this repository.
-2. Open the project folder.
-3. Open "index.html" in a modern web browser.
-4. The simulation will start automatically.
+▶️ طريقة تشغيل المشروع
 
-Controls
+1. تحميل المشروع من GitHub.
+2. فك ضغط الملفات إذا كانت مضغوطة.
+3. فتح مجلد المشروع.
+4. تشغيل ملف "index.html" باستخدام متصفح Google Chrome أو أي متصفح حديث.
+5. ستبدأ المحاكاة وتظهر بيئة الجراج ثلاثية الأبعاد.
 
-- Drag: Rotate the camera.
-- Mouse Wheel: Zoom in and out.
-- Touch / Pinch: Rotate and zoom on mobile devices.
-- Click an empty parking space: Add a car.
-- Click a parked car: Remove it.
-- Add Car: Add a car to an available space.
-- Remove Car: Remove a parked car.
-- Reset Simulation: Restart the simulation.
+🎮 طريقة استخدام المشروع
 
-Project Goal
+- Add Car: إضافة سيارة جديدة.
+- Remove Car: إخراج سيارة من الجراج.
+- Reset Simulation: إعادة تشغيل المحاكاة.
+- الضغط على مكان فارغ لإرسال سيارة إليه.
+- الضغط على سيارة متوقفة لإخراجها.
+- سحب الماوس لتدوير المشهد.
+- استخدام عجلة الماوس للتقريب والإبعاد.
 
-The goal of this project is to demonstrate basic 3D graphics, WebGL rendering, object transformations, animation, and simulation logic through an interactive parking garage.
+⚙️ فكرة عمل المشروع
+
+تبدأ السيارة من بوابة الدخول، ثم تتحرك عبر المسار المحدد حتى تصل إلى مكان الانتظار المطلوب.
+
+بعد وصول السيارة يتم تحديث حالة المكان إلى مشغول.
+
+وعند طلب إخراج السيارة، تتحرك من مكان الانتظار إلى الطريق ثم تتجه إلى بوابة الخروج.
+
+يتم تحديث حالة الجراج وعدد الأماكن الفارغة والمشغولة بصورة مستمرة.
+
+🎓 الهدف من المشروع
+
+يهدف المشروع إلى تطبيق مفاهيم البرمجة والرسوميات الحاسوبية، ومنها:
+
+- إنشاء مشاهد ثلاثية الأبعاد باستخدام WebGL.
+- استخدام التحويلات الهندسية مثل الحركة والدوران.
+- التعامل مع الإحداثيات ومسارات الحركة.
+- تطبيق الحركة التدريجية للسيارات.
+- التعامل مع أحداث المستخدم.
+- تحديث الرسوميات بصورة مستمرة.
 
 ---
 
-Developed as an educational project.
+Project Name: 3D Parking Garage
+Technologies: HTML, CSS, JavaScript, WebGL
