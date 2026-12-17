@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3D Garage Simulation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="gl"></canvas>
+
+
+  <aside id="dashboard">
+    <h1>3D Garage Simulation</h1>
+
+    <div class="stats">
+      <div><span id="total-slots">6</span>Total slots</div>
+      <div><span id="empty">0</span>Empty</div>
+      <div><span id="occupied">0</span>Occupied</div>
+      <div><span id="inside">0</span>Cars inside</div>
+      <div><span id="total-cars">3</span>Total cars</div>
+    </div>
+
+    <div id="slot-list"></div>
+
+    <div class="buttons">
+      <button id="btn-add">Add Car</button>
+      <button id="btn-remove">Remove Car</button>
+      <button id="btn-reset">Reset Simulation</button>
+    </div>
+
+    <p id="message"></p>
+    <p class="hint">Click a car to remove it, or an empty slot to park. Drag to rotate. Scroll or pinch to zoom.</p>
+  </aside>
+
+  <!-- الترتيب مهم: كل ملف بيستخدم اللي قبله -->
+  <script src="core.js"></script>
+  <script src="world.js"></script>
+  <script src="car.js"></script>
+  <script src="sim.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
